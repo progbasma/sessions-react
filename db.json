@@ -1,0 +1,63 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "name": "Normal User",
+      "email": "user@example.com",
+      "password": "user123",
+      "role": "user"
+    },
+    {
+      "id": "5029",
+      "name": "ali",
+      "email": "ali@gmail.com",
+      "password": "1234567"
+    },
+    {
+      "id": "29ae",
+      "name": "mohamed hossam",
+      "email": "mohamedhossam@gmail.com",
+      "password": "12345",
+      "role": "user"
+    },
+    {
+      "id": "9caa",
+      "name": "ahmed abdelrahman",
+      "email": "ahmed.abdelrahman@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": "6473",
+      "name": "ziad",
+      "email": "ziad@gmail.com",
+      "password": "123"
+    }
+  ],
+  "posts": [
+    {
+      "id": "1",
+      "title": "Welcome to the blog",
+      "body": "This is the first post.",
+      "author": "Admin User"
+    },
+    {
+      "id": "2",
+      "title": "Second Post",
+      "body": "This is the second post.",
+      "author": "Normal User"
+    },
+    {
+      "id": "3",
+      "title": "Third Post",
+      "body": "This is the third post.",
+      "author": "Normal User"
+    }
+  ]
+}
