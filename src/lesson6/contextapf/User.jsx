@@ -1,11 +1,18 @@
-import React from 'react'
+import React, { useContext } from 'react'
 import { Usercontext } from './Page2'
+import { Themecontext } from './Page2'
 
-function User(props) {
+
+
+function User() {
+
+const user=useContext(Usercontext);
+const theme=useContext(Themecontext);
   return (
-    <Usercontext.Consumer >
-      {(user)=>(<div>{user.name} from context</div>)} 
-    </Usercontext.Consumer>
+    <>
+      <div>{user.name} from use context</div>
+      <div>{theme.name} from use context</div>
+   </>
   )
 }
 

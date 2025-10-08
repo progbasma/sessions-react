@@ -15,12 +15,6 @@
       "role": "user"
     },
     {
-      "id": "5029",
-      "name": "ali",
-      "email": "ali@gmail.com",
-      "password": "1234567"
-    },
-    {
       "id": "29ae",
       "name": "mohamed hossam",
       "email": "mohamedhossam@gmail.com",
@@ -37,6 +31,12 @@
       "id": "6473",
       "name": "ziad",
       "email": "ziad@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": "65b3",
+      "name": "admin2",
+      "email": "admin2@example.com",
       "password": "123"
     }
   ],

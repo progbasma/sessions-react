@@ -18,6 +18,7 @@ import Loginform from './cruduser/Loginform';
 import Registerform from './cruduser/Registerform';
 import Updatepass from './cruduser/Updatepass';
 import Deleteform from './cruduser/Deleteform';
+import Page2 from "./lesson6/contextapf/Page2";
 
 function App() {
 
@@ -54,7 +55,9 @@ function App() {
         <Route path="/updatepass" element={<Updatepass />} />
         <Route path="/deleteuser" element={<Deleteform />} />
 
+
         <Route path="*" element={<Errorpage />} />
+        <Route path="/page2" element={<Page2 />} />
       </Routes>
 
     </>
